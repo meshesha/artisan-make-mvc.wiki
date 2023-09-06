@@ -13,13 +13,11 @@
     </caption>
     <thead>
         <tr style="background-color:white;">
-            
-			<th>Id</th>
-			<th>Title</th>
-			<th>Content</th>
-			<th>Created at</th>
-			<th>Updated at</th>
-
+	    <th>Id</th>
+	    <th>Title</th>
+	    <th>Content</th>
+	    <th>Created at</th>
+	    <th>Updated at</th>
             <th></th>
         </tr>
     </thead>
@@ -27,13 +25,11 @@
     @if(count($posts) > 0)
         @foreach($posts as $post)
             <tr style="background-color:white;">
-                
-				<td>{{ $post->id}} </td>
-				<td>{{ $post->title}} </td>
-				<td>{{ $post->content}} </td>
-				<td>{{ $post->created_at}} </td>
-				<td>{{ $post->updated_at}} </td>
-
+		<td>{{ $post->id}} </td>
+		<td>{{ $post->title}} </td>
+		<td>{{ $post->content}} </td>
+		<td>{{ $post->created_at}} </td>
+		<td>{{ $post->updated_at}} </td>
                 <td>
                     <a href="{{route('posts.show', $post->id)}}" 
                         style="text-decoration:none;background-color:#5bc0de;color:white;padding:5px 5px;text-align:center;display:inline-block;border-radius:5px;">

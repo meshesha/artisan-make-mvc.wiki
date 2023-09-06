@@ -1,6 +1,4 @@
-
-
-
+```php
 <div style="margin: 5px;">
     <h1>Posts</h1>
     <a href="{{ route('posts.index') }}" 
@@ -43,3 +41,4 @@
     </form>
     <br>
 </div>
+```
